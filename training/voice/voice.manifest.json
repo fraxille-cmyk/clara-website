@@ -1,7 +1,7 @@
 {
-  "version": 4,
-  "builtAt": "2026-11-28T11:45:01.682Z",
-  "sha256": "b30c3a4d67ffc2ef5723787b006f8363000d47b784fe365a630ddb3f5f968680",
+  "version": 5,
+  "builtAt": "2026-11-29T11:24:25.571Z",
+  "sha256": "3132dddd4b1b1af4e5ba196f6cf35bee94fc2b4542c6ccc355af24b785a66c65",
   "minAppBuild": 9,
   "schemaVersion": 1
 }
