@@ -1,6 +1,6 @@
 {
-  "version": 78,
-  "builtAt": "2026-11-16T11:04:49.752Z",
+  "version": 152,
+  "builtAt": "2026-12-25T11:51:31.401Z",
   "minAppBuild": 9,
   "schemaVersion": 1,
   "exercises": {
@@ -563,6 +563,150 @@
     "tiptoe-farmers-walk": {
       "file": "tiptoe-farmers-walk.jpg",
       "sha256": "ce5392aad3c30e09d3ccda6fe1eaa7b40c7aac8104e3a863fd11f4f554993d90"
+    },
+    "chair-squat": {
+      "file": "chair-squat.jpg",
+      "sha256": "9e2b958bfbbe9f3a5a3f476aefa8ca81ad9a4bd05b78baa87f415f55453b57bd"
+    },
+    "desk-push-up": {
+      "file": "desk-push-up.jpg",
+      "sha256": "f0035530baf08845d17933590048545ea0971bd67e812dbd73845509b0dbd78a"
+    },
+    "sit-up": {
+      "file": "sit-up.jpg",
+      "sha256": "a40ef4a859faaefcbd4e7a9f04e50856fdb5a5141d984cc8d6a8b8e89ee90d7c"
+    },
+    "standing-march": {
+      "file": "standing-march.jpg",
+      "sha256": "663854adcc7c5bd0ae76cafc21bb458dc0e6c546357d8a2ea8a05c728346fc27"
+    },
+    "neck-stretch": {
+      "file": "neck-stretch.jpg",
+      "sha256": "741611f46405b923a81b7406d2f06e19f93bf2276492c1060ecfc85c4b3c56be"
+    },
+    "shoulder-rolls": {
+      "file": "shoulder-rolls.jpg",
+      "sha256": "736d937e9facf7bd4e0b9be9cc9d296f87e3609d8d1f46dcc124171b12c87ddd"
+    },
+    "doorway-chest-opener": {
+      "file": "doorway-chest-opener.jpg",
+      "sha256": "448afcbe12b512e243dc4391b9f2d0e874c26f8f0dca3df524839cfb1d25ae4a"
+    },
+    "overhead-side-bend": {
+      "file": "overhead-side-bend.jpg",
+      "sha256": "d0429960e67bf3478e74e2dd04534812165d771c58e4eedca0843157bd11b4eb"
+    },
+    "standing-forward-fold": {
+      "file": "standing-forward-fold.jpg",
+      "sha256": "11f9dfd81cc1716e6c460866f976b1d44e53c7cd41714b6734fb67b761022fb6"
+    },
+    "seated-figure-four": {
+      "file": "seated-figure-four.jpg",
+      "sha256": "a1186f8f287fbacc7fd15c9fa4288b7b744f72fd064d812db379f68553a0941e"
+    },
+    "seated-twist": {
+      "file": "seated-twist.jpg",
+      "sha256": "475bef192432eb66a4b6fb6d15ce02587976f7cb63f4da57923103f97fd161b8"
+    },
+    "wrist-forearm-stretch": {
+      "file": "wrist-forearm-stretch.jpg",
+      "sha256": "678783bf2b67b0e0eb99be420652048b31fa1f29074a16bba09017f1f14f444a"
+    },
+    "ankle-circles": {
+      "file": "ankle-circles.jpg",
+      "sha256": "ecd74d3be76e755709f03f40241dede14776a1ea8395220df6b7841044c10d87"
+    },
+    "full-body-reach": {
+      "file": "full-body-reach.jpg",
+      "sha256": "3988e5b51efeb0f32965d09faed9bd4e6110df38d03df7e36c0f41a44133842a"
+    },
+    "knees-to-chest": {
+      "file": "knees-to-chest.jpg",
+      "sha256": "90e1a3146b9839409471421f24ee4b8563a5ee519fe65c6fb529d6d2b5213188"
+    },
+    "lying-twist": {
+      "file": "lying-twist.jpg",
+      "sha256": "5c91a45129e711f88a5dc2774a5fa673d20a9cea5d51e9aec1fac391d8eeb833"
+    },
+    "stand-and-reach": {
+      "file": "stand-and-reach.jpg",
+      "sha256": "7271e7891ff8e927dc2609562cfdf8c613fe0ad23151921c5d0d38530372a02b"
+    },
+    "brocade-hold-up-the-sky": {
+      "file": "brocade-hold-up-the-sky.jpg",
+      "sha256": "72b414c780ec19ac0c12c00813022054b55d1a4cdb8194eb58ab67de09b49a98"
+    },
+    "brocade-draw-the-bow": {
+      "file": "brocade-draw-the-bow.jpg",
+      "sha256": "69045d492b9f3db5f3df6719e39e246a78c499742c08a1b18da9cef918d22637"
+    },
+    "brocade-separate-heaven-earth": {
+      "file": "brocade-separate-heaven-earth.jpg",
+      "sha256": "3bef2f93010a5e65c3cf389fe611f5de86aefdd84f43b4c7549b3e69abcd5d85"
+    },
+    "brocade-look-back": {
+      "file": "brocade-look-back.jpg",
+      "sha256": "d00995e9bb18fa9691a6d7c0fa91ba9f2362b28aff79c8e7e88e31c27454bf06"
+    },
+    "brocade-sway-head-tail": {
+      "file": "brocade-sway-head-tail.jpg",
+      "sha256": "669231c8d06ab31bb63a5616bd62be8a7b4fc1fc1f4c7eca1a9d18aadabdc7b4"
+    },
+    "brocade-hold-the-feet": {
+      "file": "brocade-hold-the-feet.jpg",
+      "sha256": "7dde9c1312ed9e9ca05577fe2e1fa035a84b737025520dccff5edc2a75a2b611"
+    },
+    "brocade-punch": {
+      "file": "brocade-punch.jpg",
+      "sha256": "695a8cd27ee5b5562fe391457135cb744d69a830aff2e76df0b94fab13df1e02"
+    },
+    "brocade-heel-bounce": {
+      "file": "brocade-heel-bounce.jpg",
+      "sha256": "7d39f1a8a6ffae90c9118f15d6058b096e4e7dc3185170bde87753f3de9be046"
+    },
+    "arm-circles": {
+      "file": "arm-circles.jpg",
+      "sha256": "528854c2f43c2118b3c883c1a097c496eca976671276405b6b6d2e3a4271652a"
+    },
+    "arm-swing-knee-bend": {
+      "file": "arm-swing-knee-bend.jpg",
+      "sha256": "08e69f04dafc92ab2d17500f0c24638f3a2369ef3db00f1b89f0868c9049f653"
+    },
+    "standing-chest-opener": {
+      "file": "standing-chest-opener.jpg",
+      "sha256": "13d9caaa00e23b48a20bd93a969db2fbb8f449c109bafe9979a7dc81f94bb4ee"
+    },
+    "forward-back-bend": {
+      "file": "forward-back-bend.jpg",
+      "sha256": "5af7370aac89bf46dffb2b87e1f1cfd39d65c422b287987cde88d67d9b7d51c8"
+    },
+    "standing-twist": {
+      "file": "standing-twist.jpg",
+      "sha256": "819db6b9b356a16976e6a09774854b3a1ff4f4692a430ecdac2af1674f655e04"
+    },
+    "diagonal-reach": {
+      "file": "diagonal-reach.jpg",
+      "sha256": "3b117b291c32c7f345234675cf10948c0be31b683d6e6568c8e64dfbfdd4daa0"
+    },
+    "small-jumps": {
+      "file": "small-jumps.jpg",
+      "sha256": "319b5691a116ca1ad752a561a3016d3edcb3f6755fdae83f18fc2e2ac1721e28"
+    },
+    "deep-breath": {
+      "file": "deep-breath.jpg",
+      "sha256": "1250c477addfdfe085c481fcf5536af7332a7ac97201fe21d20fcdc8061119c8"
+    },
+    "lunge-with-reach": {
+      "file": "lunge-with-reach.jpg",
+      "sha256": "9908edaa3f021b4ac287d2b436bd7bb31fc706410bf1282af7f999100462d4dc"
+    },
+    "morning-bounce": {
+      "file": "morning-bounce.jpg",
+      "sha256": "f68e78eaa936cc34214399ed0503e59b9d99054d4cb4f7c9c66cbdc92c6ccc00"
+    },
+    "shake-out": {
+      "file": "shake-out.jpg",
+      "sha256": "c3078cc016c7bda3784b494a56863bb148204ad834d4b3a82e6d954b45178302"
     }
   },
   "sessions": {
@@ -625,6 +769,36 @@
     "home_stretch_15": {
       "file": "session-home_stretch_15.jpg",
       "sha256": "251008b1c79f52f5006b085b71129ed452855e8e7d5e947858ae188d626f5d9a"
+    }
+  },
+  "routines": {
+    "wake_up_5": {
+      "file": "routine-wake_up_5.jpg",
+      "sha256": "55c7cfa5f96a2e8643fe55a418b1cf6c02a473076b07a9cac3276c828b1771d2"
+    },
+    "eight_brocades": {
+      "file": "routine-eight_brocades.jpg",
+      "sha256": "2a3ecd086d1243859cc93656ff928cd64f10b9efa8b62bf467e5d8b0692aa040"
+    },
+    "radio_warmup": {
+      "file": "routine-radio_warmup.jpg",
+      "sha256": "dea5240389b8ec13c0eff206843028cada203a19bb6d71f3ee859deda94de200"
+    },
+    "morning_energizer_7": {
+      "file": "routine-morning_energizer_7.jpg",
+      "sha256": "3ce986d2cf4ef5cc7e0e586527fc9f03ff9e230479cda9902cb4d8353fe4d1d5"
+    },
+    "desk_reset_3": {
+      "file": "routine-desk_reset_3.jpg",
+      "sha256": "39b5ac606ec3b738c637f30a708fd8f78b49cce2dc7d4f8f533e22b485306434"
+    },
+    "full_body_stretch_5": {
+      "file": "routine-full_body_stretch_5.jpg",
+      "sha256": "89ac30199773803c63ebed196a07374cb5bac54c8c0d81453a323e959a9fd313"
+    },
+    "morning_bounce_2": {
+      "file": "routine-morning_bounce_2.jpg",
+      "sha256": "279db26bf6b12d3a3618e63dba6e5ae36aa891d43ca08c3855ec944369d0d467"
     }
   }
 }

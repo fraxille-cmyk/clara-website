@@ -1,6 +1,6 @@
 {
-  "version": 18,
-  "builtAt": "2026-11-25T00:44:16.606Z",
+  "version": 22,
+  "builtAt": "2026-12-25T11:34:47.099Z",
   "minAppBuild": 9,
   "schemaVersion": 1,
   "cards": {
@@ -71,6 +71,22 @@
     "training.build.home": {
       "file": "training-build-home.jpg",
       "sha256": "7a473a18f505274f32d1b4265a6dc7ea5091fcaa0df18d557b3b1df165196f2a"
+    },
+    "myplan.goal": {
+      "file": "myplan-goal.jpg",
+      "sha256": "8871e1d7615c84446ac491979421a0ce7d273214fb81b623a041c8fa877f4958"
+    },
+    "myplan.food": {
+      "file": "myplan-food.jpg",
+      "sha256": "d68062f459bca051c474f596ce152b45369fbb1c3ab6e03359422b06720ea76b"
+    },
+    "myplan.training": {
+      "file": "myplan-training.jpg",
+      "sha256": "85188b2db7a14eba8e5df142b89fa89fc96e9864e798707982bcfb58c8d5f486"
+    },
+    "tracker.food.plant": {
+      "file": "tracker-food-plant.jpg",
+      "sha256": "de4e54a493cf62e06830116f07b22e1ea0f808400b221e77aa776eede995c9b4"
     }
   }
 }
